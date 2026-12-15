@@ -1,0 +1,31 @@
+
+name: Daily GitHub Green
+
+on:
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily-commit:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Make daily contribution
+        run: |
+          mkdir -p daily-log
+          echo "Daily activity: $(date -u +%Y-%m-%d)" >> daily-log/activity.md
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daily-log/activity.md
+          git commit -m "chore: daily contribution $(date -u +%Y-%m-%d)"
+          git push
