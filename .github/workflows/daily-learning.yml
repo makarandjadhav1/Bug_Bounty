@@ -1,0 +1,32 @@
+name: Daily learning
+on:
+  schedule:
+    - cron: '30 3 * * *'
+    - cron: '30 6 * * *'
+    - cron: '30 9 * * *'
+    - cron: '30 12 * * *'
+    - cron: '30 15 * * *'
+    - cron: '0 17 * * *'
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: system-shield-main
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'makarandjadhav1/Bug_Bounty' && vars.LEARNING_PAUSED != 'true'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Publish due lessons
+        run: python3 -B scripts/daily_update.py
+      - if: failure()
+        run: echo 'Publication failed. Inspect checkout, queue validation and main branch permissions. Retry on main today.' >> "$GITHUB_STEP_SUMMARY"

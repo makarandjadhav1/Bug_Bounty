@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="240" viewBox="0 0 1100 240">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#10251E"/></pattern>
+  </defs>
+  <rect width="1100" height="240" rx="16" fill="#050807"/>
+  <rect width="1100" height="240" fill="url(#grid)"/>
+  <g stroke="#00FF9D" fill="#10251E" stroke-width="4">
+    <path d="M134 36L205 64V110Q205 168 134 205Q63 168 63 110V64Z"/>
+    <path d="M134 58L184 77V110Q184 153 134 181Q84 153 84 110V77Z" fill="#050807"/>
+    <path d="M105 112L126 133L164 93" fill="none" stroke-width="9"/>
+  </g>
+  <g font-family="monospace" font-size="19">
+    <text x="265" y="65" fill="#00FF9D" letter-spacing="5">DEFENSIVE SECURITY / FIELD NOTES</text>
+    <text x="260" y="147" fill="#FFF7E9" font-weight="bold" font-size="80">SYSTEM <tspan fill="#00FF9D">SHIELD</tspan></text>
+    <text x="265" y="193" fill="#A3B5AE" letter-spacing="2">MAKARAND JADHAV    /    365-DAY STUDY GUIDE</text>
+  </g>
+</svg>
