@@ -13,9 +13,9 @@
 ## Library status
 
 <!-- library:start -->
-**3** lessons published · **22** reviewed lessons waiting · **0 / 365** complete sets
+**4** lessons published · **21** reviewed lessons waiting · **0 / 365** complete sets
 
-Latest publication · [default deny route policies](11-Remediation/default-deny.md)
+Latest publication · [an interview exercise on role changes](12-Interview-Preparation/role-change.md)
 <!-- library:end -->
 
 GitHub Actions publishes reviewed notes at 09:00, 12:00, 15:00, 18:00 and 21:00 IST when material is available. Statistics measure publications only. Personal study, practical experience and findings are never inferred.

@@ -1,6 +1,6 @@
 # Publication dashboard
 
-**3** lessons published · **22** reviewed lessons waiting · **0 / 365** complete sets
+**4** lessons published · **21** reviewed lessons waiting · **0 / 365** complete sets
 
 A set contains one lesson from each track. Counts describe the library only.
 
@@ -28,9 +28,9 @@ A set contains one lesson from each track. Counts describe the library only.
 - Queued · least privilege for reporting databases
 - Queued · credential redaction in diagnostics
 
-## Practice (0 / 5)
+## Practice (1 / 5)
 
-- Queued · an interview exercise on role changes
+- [an interview exercise on role changes](12-Interview-Preparation/role-change.md)
 - Queued · a logout verification checklist
 - Queued · a SameSite interview case
 - Queued · a parameter binding review exercise
