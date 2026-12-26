@@ -1,6 +1,6 @@
 # Publication dashboard
 
-**1** lessons published · **24** reviewed lessons waiting · **0 / 365** complete sets
+**2** lessons published · **23** reviewed lessons waiting · **0 / 365** complete sets
 
 A set contains one lesson from each track. Counts describe the library only.
 
@@ -12,9 +12,9 @@ A set contains one lesson from each track. Counts describe the library only.
 - Queued · SQL structure and bound data
 - Queued · context in security events
 
-## Web defense (0 / 5)
+## Web defense (1 / 5)
 
-- Queued · ownership checks in web handlers
+- [ownership checks in web handlers](04-Web-Security/owner-checks.md)
 - Queued · session cookie security attributes
 - Queued · synchronizer tokens for forms
 - Queued · safe sorting in data tables

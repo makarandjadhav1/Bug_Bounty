@@ -13,9 +13,9 @@
 ## Library status
 
 <!-- library:start -->
-**1** lessons published · **24** reviewed lessons waiting · **0 / 365** complete sets
+**2** lessons published · **23** reviewed lessons waiting · **0 / 365** complete sets
 
-Latest publication · [identity and permission boundaries](01-Fundamentals/identity-permission.md)
+Latest publication · [ownership checks in web handlers](04-Web-Security/owner-checks.md)
 <!-- library:end -->
 
 GitHub Actions publishes reviewed notes at 09:00, 12:00, 15:00, 18:00 and 21:00 IST when material is available. Statistics measure publications only. Personal study, practical experience and findings are never inferred.
