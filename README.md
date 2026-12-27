@@ -13,9 +13,9 @@
 ## Library status
 
 <!-- library:start -->
-**8** lessons published · **17** reviewed lessons waiting · **1 / 365** complete sets
+**9** lessons published · **16** reviewed lessons waiting · **1 / 365** complete sets
 
-Latest publication · [session renewal after authentication](11-Remediation/session-rotation.md)
+Latest publication · [a logout verification checklist](14-Security-Checklists/logout.md)
 <!-- library:end -->
 
 GitHub Actions publishes reviewed notes at 09:00, 12:00, 15:00, 18:00 and 21:00 IST when material is available. Statistics measure publications only. Personal study, practical experience and findings are never inferred.
