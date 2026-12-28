@@ -13,9 +13,9 @@
 ## Library status
 
 <!-- library:start -->
-**13** lessons published · **12** reviewed lessons waiting · **2 / 365** complete sets
+**14** lessons published · **11** reviewed lessons waiting · **2 / 365** complete sets
 
-Latest publication · [origin validation behind a proxy](11-Remediation/origin-policy.md)
+Latest publication · [a SameSite interview case](12-Interview-Preparation/same-site.md)
 <!-- library:end -->
 
 GitHub Actions publishes reviewed notes at 09:00, 12:00, 15:00, 18:00 and 21:00 IST when material is available. Statistics measure publications only. Personal study, practical experience and findings are never inferred.
