@@ -1,6 +1,6 @@
 # Publication dashboard
 
-**12** lessons published · **13** reviewed lessons waiting · **2 / 365** complete sets
+**13** lessons published · **12** reviewed lessons waiting · **2 / 365** complete sets
 
 A set contains one lesson from each track. Counts describe the library only.
 
@@ -20,11 +20,11 @@ A set contains one lesson from each track. Counts describe the library only.
 - Queued · safe sorting in data tables
 - Queued · structured logging at web boundaries
 
-## Remediation (2 / 5)
+## Remediation (3 / 5)
 
 - [default deny route policies](11-Remediation/default-deny.md)
 - [session renewal after authentication](11-Remediation/session-rotation.md)
-- Queued · origin validation behind a proxy
+- [origin validation behind a proxy](11-Remediation/origin-policy.md)
 - Queued · least privilege for reporting databases
 - Queued · credential redaction in diagnostics
 
