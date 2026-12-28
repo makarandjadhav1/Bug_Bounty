@@ -13,9 +13,9 @@
 ## Library status
 
 <!-- library:start -->
-**10** lessons published · **15** reviewed lessons waiting · **2 / 365** complete sets
+**11** lessons published · **14** reviewed lessons waiting · **2 / 365** complete sets
 
-Latest publication · [a guide to session timeout terminology](Resources/timeout-guide.md)
+Latest publication · [browser credentials and request intent](02-Networking/ambient-credentials.md)
 <!-- library:end -->
 
 GitHub Actions publishes reviewed notes at 09:00, 12:00, 15:00, 18:00 and 21:00 IST when material is available. Statistics measure publications only. Personal study, practical experience and findings are never inferred.

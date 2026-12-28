@@ -1,14 +1,14 @@
 # Publication dashboard
 
-**10** lessons published · **15** reviewed lessons waiting · **2 / 365** complete sets
+**11** lessons published · **14** reviewed lessons waiting · **2 / 365** complete sets
 
 A set contains one lesson from each track. Counts describe the library only.
 
-## Foundations (2 / 5)
+## Foundations (3 / 5)
 
 - [identity and permission boundaries](01-Fundamentals/identity-permission.md)
 - [session state across requests](01-Fundamentals/session-state.md)
-- Queued · browser credentials and request intent
+- [browser credentials and request intent](02-Networking/ambient-credentials.md)
 - Queued · SQL structure and bound data
 - Queued · context in security events
 
