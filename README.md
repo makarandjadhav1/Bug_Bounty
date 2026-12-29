@@ -13,9 +13,9 @@
 ## Library status
 
 <!-- library:start -->
-**15** lessons published · **10** reviewed lessons waiting · **3 / 365** complete sets
+**16** lessons published · **9** reviewed lessons waiting · **3 / 365** complete sets
 
-Latest publication · [a reference map for CSRF controls](Resources/csrf-map.md)
+Latest publication · [SQL structure and bound data](01-Fundamentals/query-structure.md)
 <!-- library:end -->
 
 GitHub Actions publishes reviewed notes at 09:00, 12:00, 15:00, 18:00 and 21:00 IST when material is available. Statistics measure publications only. Personal study, practical experience and findings are never inferred.
