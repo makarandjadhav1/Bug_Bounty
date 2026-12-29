@@ -13,9 +13,9 @@
 ## Library status
 
 <!-- library:start -->
-**18** lessons published · **7** reviewed lessons waiting · **3 / 365** complete sets
+**19** lessons published · **6** reviewed lessons waiting · **3 / 365** complete sets
 
-Latest publication · [least privilege for reporting databases](11-Remediation/db-roles.md)
+Latest publication · [a parameter binding review exercise](12-Interview-Preparation/review-query.md)
 <!-- library:end -->
 
 GitHub Actions publishes reviewed notes at 09:00, 12:00, 15:00, 18:00 and 21:00 IST when material is available. Statistics measure publications only. Personal study, practical experience and findings are never inferred.
