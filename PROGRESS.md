@@ -1,6 +1,6 @@
 # Publication dashboard
 
-**16** lessons published · **9** reviewed lessons waiting · **3 / 365** complete sets
+**17** lessons published · **8** reviewed lessons waiting · **3 / 365** complete sets
 
 A set contains one lesson from each track. Counts describe the library only.
 
@@ -12,12 +12,12 @@ A set contains one lesson from each track. Counts describe the library only.
 - [SQL structure and bound data](01-Fundamentals/query-structure.md)
 - Queued · context in security events
 
-## Web defense (3 / 5)
+## Web defense (4 / 5)
 
 - [ownership checks in web handlers](04-Web-Security/owner-checks.md)
 - [session cookie security attributes](04-Web-Security/cookie-flags.md)
 - [synchronizer tokens for forms](06-Secure-Coding/form-tokens.md)
-- Queued · safe sorting in data tables
+- [safe sorting in data tables](06-Secure-Coding/sort-options.md)
 - Queued · structured logging at web boundaries
 
 ## Remediation (3 / 5)

@@ -13,9 +13,9 @@
 ## Library status
 
 <!-- library:start -->
-**16** lessons published · **9** reviewed lessons waiting · **3 / 365** complete sets
+**17** lessons published · **8** reviewed lessons waiting · **3 / 365** complete sets
 
-Latest publication · [SQL structure and bound data](01-Fundamentals/query-structure.md)
+Latest publication · [safe sorting in data tables](06-Secure-Coding/sort-options.md)
 <!-- library:end -->
 
 GitHub Actions publishes reviewed notes at 09:00, 12:00, 15:00, 18:00 and 21:00 IST when material is available. Statistics measure publications only. Personal study, practical experience and findings are never inferred.
