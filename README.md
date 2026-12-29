@@ -13,9 +13,9 @@
 ## Library status
 
 <!-- library:start -->
-**17** lessons published · **8** reviewed lessons waiting · **3 / 365** complete sets
+**18** lessons published · **7** reviewed lessons waiting · **3 / 365** complete sets
 
-Latest publication · [safe sorting in data tables](06-Secure-Coding/sort-options.md)
+Latest publication · [least privilege for reporting databases](11-Remediation/db-roles.md)
 <!-- library:end -->
 
 GitHub Actions publishes reviewed notes at 09:00, 12:00, 15:00, 18:00 and 21:00 IST when material is available. Statistics measure publications only. Personal study, practical experience and findings are never inferred.
