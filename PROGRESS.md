@@ -1,6 +1,6 @@
 # Publication dashboard
 
-**23** lessons published · **2** reviewed lessons waiting · **4 / 365** complete sets
+**24** lessons published · **1** reviewed lessons waiting · **4 / 365** complete sets
 
 A set contains one lesson from each track. Counts describe the library only.
 
@@ -28,13 +28,13 @@ A set contains one lesson from each track. Counts describe the library only.
 - [least privilege for reporting databases](11-Remediation/db-roles.md)
 - [credential redaction in diagnostics](11-Remediation/log-redaction.md)
 
-## Practice (4 / 5)
+## Practice (5 / 5)
 
 - [an interview exercise on role changes](12-Interview-Preparation/role-change.md)
 - [a logout verification checklist](14-Security-Checklists/logout.md)
 - [a SameSite interview case](12-Interview-Preparation/same-site.md)
 - [a parameter binding review exercise](12-Interview-Preparation/review-query.md)
-- Queued · a logging outage exercise
+- [a logging outage exercise](14-Security-Checklists/log-outage.md)
 
 ## Field guide (4 / 5)
 

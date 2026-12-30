@@ -13,9 +13,9 @@
 ## Library status
 
 <!-- library:start -->
-**23** lessons published · **2** reviewed lessons waiting · **4 / 365** complete sets
+**24** lessons published · **1** reviewed lessons waiting · **4 / 365** complete sets
 
-Latest publication · [credential redaction in diagnostics](11-Remediation/log-redaction.md)
+Latest publication · [a logging outage exercise](14-Security-Checklists/log-outage.md)
 <!-- library:end -->
 
 GitHub Actions publishes reviewed notes at 09:00, 12:00, 15:00, 18:00 and 21:00 IST when material is available. Statistics measure publications only. Personal study, practical experience and findings are never inferred.
