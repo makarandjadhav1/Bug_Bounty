@@ -1,6 +1,6 @@
 # Publication dashboard
 
-**24** lessons published · **1** reviewed lessons waiting · **4 / 365** complete sets
+**25** lessons published · **0** reviewed lessons waiting · **5 / 365** complete sets
 
 A set contains one lesson from each track. Counts describe the library only.
 
@@ -36,10 +36,10 @@ A set contains one lesson from each track. Counts describe the library only.
 - [a parameter binding review exercise](12-Interview-Preparation/review-query.md)
 - [a logging outage exercise](14-Security-Checklists/log-outage.md)
 
-## Field guide (4 / 5)
+## Field guide (5 / 5)
 
 - [a glossary of policy inputs](Resources/policy-glossary.md)
 - [a guide to session timeout terminology](Resources/timeout-guide.md)
 - [a reference map for CSRF controls](Resources/csrf-map.md)
 - [a stored procedure review guide](Resources/stored-procedures.md)
-- Queued · a timeline glossary for investigators
+- [a timeline glossary for investigators](09-Digital-Forensics/event-time.md)

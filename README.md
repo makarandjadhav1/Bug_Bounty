@@ -13,9 +13,9 @@
 ## Library status
 
 <!-- library:start -->
-**24** lessons published · **1** reviewed lessons waiting · **4 / 365** complete sets
+**25** lessons published · **0** reviewed lessons waiting · **5 / 365** complete sets
 
-Latest publication · [a logging outage exercise](14-Security-Checklists/log-outage.md)
+Latest publication · [a timeline glossary for investigators](09-Digital-Forensics/event-time.md)
 <!-- library:end -->
 
 GitHub Actions publishes reviewed notes at 09:00, 12:00, 15:00, 18:00 and 21:00 IST when material is available. Statistics measure publications only. Personal study, practical experience and findings are never inferred.
