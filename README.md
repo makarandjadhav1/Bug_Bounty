@@ -13,9 +13,9 @@
 ## Library status
 
 <!-- library:start -->
-**20** lessons published · **5** reviewed lessons waiting · **4 / 365** complete sets
+**21** lessons published · **4** reviewed lessons waiting · **4 / 365** complete sets
 
-Latest publication · [a stored procedure review guide](Resources/stored-procedures.md)
+Latest publication · [context in security events](10-Incident-Response/event-context.md)
 <!-- library:end -->
 
 GitHub Actions publishes reviewed notes at 09:00, 12:00, 15:00, 18:00 and 21:00 IST when material is available. Statistics measure publications only. Personal study, practical experience and findings are never inferred.
